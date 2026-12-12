@@ -1,5 +1,7 @@
 # GXPEngine-web
 
+**[▶ Play the demo](https://acdh2.github.io/GXPEngine-web/)**: walk with WASD or the arrow keys and collect the coins.
+
 A small 2D game engine for the browser, based on the ideas of the C# GXPEngine: you create a `Sprite`, add it with `addChild`, and write its behavior in `update()`. No build step, no server, no installation: open `index.html` and the game runs.
 
 ```js
