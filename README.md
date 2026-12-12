@@ -89,7 +89,17 @@ Sprites have a collider by default. For backgrounds and text you can turn it off
 
 ## Good to know
 
-- Browsers only play sound after the player has clicked or pressed a key. That's why the game starts with "Click or press a key to start". Turn this off with `{ clickToStart: false }`.
+- Browsers only play sound after the player has clicked or pressed a key. That's why the game starts with "Click or press a key to start". To start the game immediately instead, pass `clickToStart: false` in the options of your game's `super` call:
+
+  ```js
+  class MyGame extends Game {
+  	constructor() {
+  		super(800, 600, { clickToStart: false });
+  	}
+  }
+  ```
+
+  The game then starts as soon as everything has loaded. Sound stays silent until the player's first click or key press, and the keyboard only works once the page has focus (when the game is embedded in another page, the player may need to click it first).
 - In JavaScript, `this.` is required, where C# leaves it implicit.
 - An error in your code, or a file that can't be found, is shown in red in the game. Details are in the browser console (F12, or ⌥⌘I on a Mac).
 
